@@ -1,0 +1,76 @@
+﻿@model EduPortal.Models.Course
+
+@{
+    ViewData["Title"] = "Create"; Layout = "_Layout2";
+}
+
+<h1>Create</h1>
+
+<h4>Course</h4>
+<hr />
+<div class="row">
+    <div class="col-md-4">
+        <form asp-action="Create">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            <div class="form-group">
+                <label asp-for="Name" class="control-label"></label>
+                <input asp-for="Name" class="form-control" />
+                <span asp-validation-for="Name" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="ArabicName" class="control-label"></label>
+                <input asp-for="ArabicName" class="form-control" />
+                <span asp-validation-for="ArabicName" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Description" class="control-label"></label>
+                <input asp-for="Description" class="form-control" />
+                <span asp-validation-for="Description" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="ArabicDescription" class="control-label"></label>
+                <input asp-for="ArabicDescription" class="form-control" />
+                <span asp-validation-for="ArabicDescription" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="IsActive" class="control-label"></label>
+                <input asp-for="IsActive" class="form-control" />
+                <span asp-validation-for="IsActive" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="CreatedHour" class="control-label"></label>
+                <input asp-for="CreatedHour" class="form-control" />
+                <span asp-validation-for="CreatedHour" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="PassMark" class="control-label"></label>
+                <input asp-for="PassMark" class="form-control" />
+                <span asp-validation-for="PassMark" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="SpectializationId" class="control-label"></label>
+                <select asp-for="SpectializationId" class ="form-control" asp-items="ViewBag.SpectializationId"></select>
+            </div>
+            <div class="form-group">
+                <label asp-for="CourseAssociatedId" class="control-label"></label>
+                <select asp-for="CourseAssociatedId" class ="form-control" asp-items="ViewBag.CourseAssociatedId"></select>
+            </div>
+            <div class="form-group">
+                <label asp-for="Image" class="control-label"></label>
+                <input asp-for="Image" class="form-control" />
+                <span asp-validation-for="Image" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <input type="submit" value="Create" class="btn btn-primary" />
+            </div>
+        </form>
+    </div>
+</div>
+
+<div>
+    <a asp-action="Index">Back to List</a>
+</div>
+
+@section Scripts {
+    
+}
